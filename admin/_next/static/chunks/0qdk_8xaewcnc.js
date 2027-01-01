@@ -1,1 +1,0 @@
-(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,9595,a=>{a.q("/osmbuddy-demo/admin/_next/static/media/logo.1warm5u7pgk1f.svg")}]);

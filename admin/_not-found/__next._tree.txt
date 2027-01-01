@@ -1,4 +1,4 @@
 :HL["/osmbuddy-demo/admin/_next/static/chunks/27uzkjxm8dm4w.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"FevUc2QtTkJuHqvLV5A47","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"pNg84XrAP3VxZ-jWyllnq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
